@@ -4,7 +4,7 @@
 <summary>[Get] Convert </summary>
 
 ```
-https://api.exchangeratesapi.io/v1/convert
+http://35.194.232.28/convert
     ? from = EUR
     & to = USD
     & amount = 25
