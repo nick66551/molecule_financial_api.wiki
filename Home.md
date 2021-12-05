@@ -13,7 +13,7 @@ https://api.exchangeratesapi.io/v1/convert
 Parameter | Description  |
 --------------|:-----:|
 `from`    | [required] The three-letter currency code of the currency you would like to convert from, only support `EUR` |
-`to`    | [required] The three-letter currency code of the currency you would like to convert to, you can refer (valid list)[]|
+`to`    | [required] The three-letter currency code of the currency you would like to convert to, you can refer [concurrency valid list](https://github.com/nick66551/molecule_financial_api/wiki/Concurrency-valid-list)|
 `amount`  | [required] The amount to be converted. |
 
 #### API Response
